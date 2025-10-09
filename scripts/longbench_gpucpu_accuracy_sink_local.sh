@@ -1,3 +1,5 @@
+# measure accuracy, support personal define kv usage rate, dataset and method 
+
 cd evaluation/LongBench
 
 # model="Meta-Llama-3.1-8B-Instruct"
