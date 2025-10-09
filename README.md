@@ -56,7 +56,31 @@ make -j
 cd SentKVCompress/ops
 bash setup.sh
 ```
+## Evaluation
+1. Accuracy
+```
+cd SentKVCompress/scripts
+bash longbench_gpucpu_accuracy_sink_local.sh
+```
 
+2. Speed
+```
+cd SentKVCompress/scripts
+bash longbench_gpucpu_sink_local_measurespeed.sh
+```
+
+3. Peak Memory
+```
+cd SentKVCompress/scripts
+bash longbench_gpucpu_sink_local_measure_peak_memory.sh
+```
+
+4. Ablation
+```
+cd SentKVCompress/scripts/ablation
+bash longbench_gpucpu_shortinputids_sink_local_ablation1.sh
+bash longbench_gpucpu_shortinputids_sink_local_ablation2.sh
+```
 
 ## Citation
 
