@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/share/liujun/lidong/recurrence/Quest/kernels/build/_deps/rapids-cmake-subbuild/CMakeFiles/rapids-cmake-populate"
+		},
+		{
+			"file" : "/share/liujun/lidong/recurrence/Quest/kernels/build/_deps/rapids-cmake-subbuild/CMakeFiles/rapids-cmake-populate.rule"
+		},
+		{
+			"file" : "/share/liujun/lidong/recurrence/Quest/kernels/build/_deps/rapids-cmake-subbuild/CMakeFiles/rapids-cmake-populate-complete.rule"
+		},
+		{
+			"file" : "/share/liujun/lidong/recurrence/Quest/kernels/build/_deps/rapids-cmake-subbuild/rapids-cmake-populate-prefix/src/rapids-cmake-populate-stamp/rapids-cmake-populate-build.rule"
+		},
+		{
+			"file" : "/share/liujun/lidong/recurrence/Quest/kernels/build/_deps/rapids-cmake-subbuild/rapids-cmake-populate-prefix/src/rapids-cmake-populate-stamp/rapids-cmake-populate-configure.rule"
+		},
+		{
+			"file" : "/share/liujun/lidong/recurrence/Quest/kernels/build/_deps/rapids-cmake-subbuild/rapids-cmake-populate-prefix/src/rapids-cmake-populate-stamp/rapids-cmake-populate-download.rule"
+		},
+		{
+			"file" : "/share/liujun/lidong/recurrence/Quest/kernels/build/_deps/rapids-cmake-subbuild/rapids-cmake-populate-prefix/src/rapids-cmake-populate-stamp/rapids-cmake-populate-install.rule"
+		},
+		{
+			"file" : "/share/liujun/lidong/recurrence/Quest/kernels/build/_deps/rapids-cmake-subbuild/rapids-cmake-populate-prefix/src/rapids-cmake-populate-stamp/rapids-cmake-populate-mkdir.rule"
+		},
+		{
+			"file" : "/share/liujun/lidong/recurrence/Quest/kernels/build/_deps/rapids-cmake-subbuild/rapids-cmake-populate-prefix/src/rapids-cmake-populate-stamp/rapids-cmake-populate-patch.rule"
+		},
+		{
+			"file" : "/share/liujun/lidong/recurrence/Quest/kernels/build/_deps/rapids-cmake-subbuild/rapids-cmake-populate-prefix/src/rapids-cmake-populate-stamp/rapids-cmake-populate-test.rule"
+		},
+		{
+			"file" : "/share/liujun/lidong/recurrence/Quest/kernels/build/_deps/rapids-cmake-subbuild/rapids-cmake-populate-prefix/src/rapids-cmake-populate-stamp/rapids-cmake-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"rapids-cmake-populate"
+		],
+		"name" : "rapids-cmake-populate"
+	}
+}

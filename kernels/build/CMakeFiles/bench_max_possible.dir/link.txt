@@ -1,0 +1,1 @@
+/usr/bin/g++ @CMakeFiles/bench_max_possible.dir/objects1.rsp -o bench_max_possible @CMakeFiles/bench_max_possible.dir/linkLibs.rsp -L"/share/liujun/lidong/cuda/cuda12.4/targets/x86_64-linux/lib/stubs" -L"/share/liujun/lidong/cuda/cuda12.4/targets/x86_64-linux/lib"

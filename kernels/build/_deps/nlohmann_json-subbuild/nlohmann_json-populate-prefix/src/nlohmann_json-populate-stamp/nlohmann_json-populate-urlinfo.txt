@@ -1,0 +1,12 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The download step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+method=url
+command=/share/liujun/apps/anaconda3/envs/quest/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/share/liujun/lidong/recurrence/Quest/kernels/build/_deps/nlohmann_json-subbuild/nlohmann_json-populate-prefix/src/nlohmann_json-populate-stamp/download-nlohmann_json-populate.cmake;COMMAND;/share/liujun/apps/anaconda3/envs/quest/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/share/liujun/lidong/recurrence/Quest/kernels/build/_deps/nlohmann_json-subbuild/nlohmann_json-populate-prefix/src/nlohmann_json-populate-stamp/verify-nlohmann_json-populate.cmake;COMMAND;/share/liujun/apps/anaconda3/envs/quest/bin/cmake;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;/share/liujun/lidong/recurrence/Quest/kernels/build/_deps/nlohmann_json-subbuild/nlohmann_json-populate-prefix/src/nlohmann_json-populate-stamp/extract-nlohmann_json-populate.cmake
+source_dir=/share/liujun/lidong/recurrence/Quest/kernels/build/_deps/nlohmann_json-src
+work_dir=/share/liujun/lidong/recurrence/Quest/kernels/build/_deps
+url(s)=https://github.com/nlohmann/json/releases/download/v3.9.1/include.zip
+hash=SHA256=6bea5877b1541d353bd77bdfbdb2696333ae5ed8f9e8cc22df657192218cad91
+      no_extract=
+

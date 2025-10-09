@@ -1,0 +1,6 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The update step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+command=/share/liujun/apps/anaconda3/envs/quest/bin/cmake;-E;copy;/share/liujun/lidong/recurrence/Quest/kernels/3rdparty/nvbench/cmake/patches/nlohmann_json.hpp;./include/nlohmann/json.hpp
+work_dir=/share/liujun/lidong/recurrence/Quest/kernels/build/_deps/nlohmann_json-src

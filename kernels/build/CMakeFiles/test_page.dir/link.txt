@@ -1,0 +1,1 @@
+/usr/bin/g++ @CMakeFiles/test_page.dir/objects1.rsp -o test_page @CMakeFiles/test_page.dir/linkLibs.rsp -L"/share/liujun/lidong/cuda/cuda12.4/targets/x86_64-linux/lib/stubs" -L"/share/liujun/lidong/cuda/cuda12.4/targets/x86_64-linux/lib"

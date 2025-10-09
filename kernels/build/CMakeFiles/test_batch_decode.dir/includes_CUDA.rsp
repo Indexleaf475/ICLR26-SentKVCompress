@@ -1,0 +1,1 @@
+-I/share/liujun/lidong/recurrence/Quest/kernels/include -I/share/liujun/lidong/recurrence/Quest/kernels/3rdparty/flashinfer/include -I/share/liujun/lidong/recurrence/Quest/kernels/src/include -isystem /share/liujun/lidong/recurrence/Quest/kernels/3rdparty/googletest/googletest/include -isystem /share/liujun/lidong/recurrence/Quest/kernels/3rdparty/googletest/googletest

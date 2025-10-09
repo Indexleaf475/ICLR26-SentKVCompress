@@ -1,0 +1,1 @@
+/usr/bin/g++ @CMakeFiles/nvbench.ctl.dir/objects1.rsp -o ../../../bin/nvbench-ctl @CMakeFiles/nvbench.ctl.dir/linkLibs.rsp -L"/share/liujun/lidong/cuda/cuda12.4/targets/x86_64-linux/lib/stubs" -L"/share/liujun/lidong/cuda/cuda12.4/targets/x86_64-linux/lib"

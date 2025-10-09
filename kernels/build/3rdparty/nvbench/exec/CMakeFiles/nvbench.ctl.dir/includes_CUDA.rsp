@@ -1,0 +1,1 @@
+-I/share/liujun/lidong/recurrence/Quest/kernels/3rdparty/nvbench -I/share/liujun/lidong/recurrence/Quest/kernels/build/3rdparty/nvbench -isystem "/share/liujun/lidong/cuda/cuda12.4/targets/x86_64-linux/include" -isystem /share/liujun/lidong/cuda/cuda12.4/extras/CUPTI/include -isystem /share/liujun/apps/anaconda3/envs/quest/include
