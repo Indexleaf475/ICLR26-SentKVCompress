@@ -1,0 +1,14 @@
+{
+    "llama2-7b-chat-4k": "meta-llama/Llama-2-7b-chat-hf",
+    "longchat-v1.5-7b-32k": "/share/liujun/lidong/.cache/huggingface/hub/models--lmsys--longchat-7b-v1.5-32k/snapshots/389eea141540fe7d2c314eacdfe980ae1415c6c0",
+    "xgen-7b-8k": "Salesforce/xgen-7b-8k-inst",
+    "internlm-7b-8k": "internlm/internlm-chat-7b-8k",
+    "chatglm2-6b": "THUDM/chatglm2-6b",
+    "chatglm2-6b-32k": "THUDM/chatglm2-6b-32k",
+    "chatglm3-6b-32k": "THUDM/chatglm3-6b-32k",
+    "vicuna-v1.5-7b-16k": "lmsys/vicuna-7b-v1.5-16k", 
+    "Mistral-7B-Instruct-v0.3": "mistralai/Mistral-7B-Instruct-v0.3", 
+    "Mistral-7B-Instruct-v0.2":"/root/liujun/Mistral-7B-Instruct-v0.2/",
+    "Meta-Llama-3.1-8B-Instruct": "/root/liujun/lidong/.cache/huggingface/models--meta-llama--Llama-3.1-8B-Instruct",
+    "deepseek_r1_distill_llama8b":"/root/liujun/jiancai/deepseek_r1_distill_llama8B/"
+}
