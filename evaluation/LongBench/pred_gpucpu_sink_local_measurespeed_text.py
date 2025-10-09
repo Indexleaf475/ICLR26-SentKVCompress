@@ -204,9 +204,9 @@ def get_pred_measure_speed(
 
         if args.method=="quest":
             print_green(f"  use quest attention")
-            quest_attention_origin.set_layer_id(32)
+            sentkvcompress_sparseattn_origin.set_layer_id(32)
 
-            quest_attention_origin.enable_quest_attention_eval(model,args)
+            sentkvcompress_sparseattn_origin.enable_quest_attention_eval(model,args)
         elif args.method=="semantic":
             print_green(f"  use semantic attention")
             quest_attention_se_only_sparseattn_fast_gpucpu_sink_local_fast.set_layer_id(32)

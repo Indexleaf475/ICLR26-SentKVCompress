@@ -216,9 +216,9 @@ def get_pred(
 
         if args.method=="quest":
             print_green(f"  use quest attention")
-            quest_attention_origin.set_layer_id(32)
+            sentkvcompress_sparseattn_origin.set_layer_id(32)
 
-            quest_attention_origin.enable_quest_attention_eval(model,args)
+            sentkvcompress_sparseattn_origin.enable_quest_attention_eval(model,args)
         elif args.method=="semantic":
             print_green(f"  use semantic attention")
             B.set_layer_id(32)
